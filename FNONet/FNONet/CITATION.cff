@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use FNONet in research, please cite this software."
+title: "FNONet"
+type: software
+version: 0.1.0
+date-released: 2026-08-12
+authors:
+  - name: "FNONet contributors"
+license: PolyForm-Noncommercial-1.0.0
