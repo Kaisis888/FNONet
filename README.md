@@ -1,6 +1,6 @@
-# FNONet
+# EEG_FNONet
 
-**FNONet** is a dataset-agnostic Fourier Neural Operator network for EEG decoding. It converts raw EEG windows into spectral features, models spatial structure with Fourier operators, models within-window dynamics with temporal Fourier operators, and can optionally model sequences of EEG windows with a causal LSTM.
+**EEG_FNONet** is a dataset-agnostic Fourier Neural Operator network for EEG decoding. It converts raw EEG windows into spectral features, models spatial structure with Fourier operators, models within-window dynamics with temporal Fourier operators, and can optionally model sequences of EEG windows with a causal LSTM.
 
 The package is designed so that dataset-specific loading, labels, subjects, event definitions, and evaluation protocols stay outside the model.
 
